@@ -1,10 +1,10 @@
 # Atlanta Jobs
 
-Open roles in Atlanta: 48 roles at 32 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=atlanta).** Last updated 2026-12-04.
+Open roles in Atlanta: 48 roles at 29 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=atlanta).** Last updated 2026-12-05.
 
 All 48 are listed below. Browse the newest on [warmada.com/jobs/atlanta](https://warmada.com/jobs/atlanta?utm_source=github&utm_medium=list&utm_campaign=atlanta).
 
-**By role:** Software Engineering (1) · Data (2) · Product Management (2) · Design (2) · Marketing (1) · Sales (6) · Operations (6) · Finance (4) · HR & Recruiting (2) · Other (22)
+**By role:** Software Engineering (1) · Data (1) · Product Management (2) · Design (1) · Sales (6) · Operations (6) · Finance (3) · HR & Recruiting (4) · Other (24)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when its posting names Atlanta. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -16,11 +16,10 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | Sonatype | Software Engineer Intern - 2027 Summer | Atlanta, GA - Hybrid | Dec 3 | [Apply](https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb) · [Find the hiring manager](https://warmada.com/job/sonatype-software-engineer-intern-2027-summer-41a874b7-b1af-489a-ab77-47ddb134290e?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
 
-## Data (2)
+## Data (1)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
-| PrizePicks | Data Science Internship - Spring 2027 | Atlanta, GA preferred, Remote | Dec 2 | [Apply](https://prizepicks.com/position?gh_jid=8209421003) · [Find the hiring manager](https://warmada.com/job/prizepicks-data-science-internship-spring-2027-fc70926b-3cce-4210-9d9e-721a4e4ebecb?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
 | [FanDuel](https://warmada.com/companies/fanduel?utm_source=github&utm_medium=list&utm_campaign=atlanta) | Senior Data Engineer | Atlanta, Georgia, United States | Nov 30 | [Apply](https://www.fanduel.careers/open-positions?gh_jid=8346939) · [Find the hiring manager](https://warmada.com/job/fanduel-senior-data-engineer-845d9981-5ed8-40e1-9dac-142be62f1601?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
 
 ## Product Management (2)
@@ -30,18 +29,11 @@ A bad listing? Email hello@warmada.com with the link.
 | [FanDuel](https://warmada.com/companies/fanduel?utm_source=github&utm_medium=list&utm_campaign=atlanta) | Senior Data Product Manager | Atlanta, Georgia, United States | Nov 24 | [Apply](https://www.fanduel.careers/open-positions?gh_jid=8414034) · [Find the hiring manager](https://warmada.com/job/fanduel-senior-data-product-manager-472ca234-9608-4b0d-bf3a-7fdc912689e4?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
 | [FanDuel](https://warmada.com/companies/fanduel?utm_source=github&utm_medium=list&utm_campaign=atlanta) | Data Product Manager | Atlanta, Georgia, United States | Nov 24 | [Apply](https://www.fanduel.careers/open-positions?gh_jid=8414032) · [Find the hiring manager](https://warmada.com/job/fanduel-data-product-manager-4a85129f-6289-417b-8828-f8cdfb421e79?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
 
-## Design (2)
+## Design (1)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | New Relic | Senior Visual Designer (Brand &amp; Design Systems) | Atlanta, Georgia, USA | Dec 2 | [Apply](https://job-boards.greenhouse.io/newrelic/jobs/5498389008) · [Find the hiring manager](https://warmada.com/job/new-relic-senior-visual-designer-brand-and-design-systems-ee3fe6ba-a132-4e05-bf27-e2b0421942cb?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
-| PrizePicks | Senior Product Designer | Atlanta, GA preferred, Remote | Nov 23 | [Apply](https://prizepicks.com/position?gh_jid=8046063003) · [Find the hiring manager](https://warmada.com/job/prizepicks-senior-product-designer-cc3e5b69-5053-4795-981d-bae9f5edd000?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
-
-## Marketing (1)
-
-| Company | Role | Location | Posted | Links |
-| --- | --- | --- | --- | --- |
-| [PagerDuty](https://warmada.com/companies/pagerduty?utm_source=github&utm_medium=list&utm_campaign=atlanta) | Senior Manager, Performance Marketing | Atlanta; San Francisco | Nov 20 | [Apply](https://job-boards.greenhouse.io/pagerduty/jobs/6253607004) · [Find the hiring manager](https://warmada.com/job/pagerduty-senior-manager-performance-marketing-ea24c0e7-bfde-4bc3-bcc4-a4a91b066396?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
 
 ## Sales (6)
 
@@ -65,26 +57,31 @@ A bad listing? Email hello@warmada.com with the link.
 | [Temporal](https://warmada.com/companies/temporal?utm_source=github&utm_medium=list&utm_campaign=atlanta) | GTM Enablement Manager, Field Training &amp; Readiness | Atlanta, Georgia | Nov 23 | [Apply](https://jobs.ashbyhq.com/temporal/2a3ce02e-d4db-4798-ba15-3ea6f6bc951e) · [Find the hiring manager](https://warmada.com/job/temporal-gtm-enablement-manager-field-training-and-readiness-8dd71ef1-591d-4883-a410-97a9b1b42873?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
 | [Zipline](https://warmada.com/companies/zipline?utm_source=github&utm_medium=list&utm_campaign=atlanta) | Business Operations Lead, Atlanta \| Field Operations | Atlanta, Georgia, USA | Nov 23 | [Apply](https://www.zipline.com/open-roles/8213447003?gh_jid=8213447003) · [Find the hiring manager](https://warmada.com/job/zipline-business-operations-lead-atlanta-field-operations-3faa731c-3d9d-4cef-95e7-1e13b8036693?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
 
-## Finance (4)
+## Finance (3)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Cortland](https://warmada.com/companies/cortland?utm_source=github&utm_medium=list&utm_campaign=atlanta) | Accounts Payable Coordinator - Atlanta, GA | Atlanta, GA | Dec 4 | [Apply](https://job-boards.greenhouse.io/cortland/jobs/4532446009) · [Find the hiring manager](https://warmada.com/job/cortland-accounts-payable-coordinator-atlanta-ga-d6fa93c2-1e2f-4664-9992-fb33b633310c?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
 | [Roofstock](https://warmada.com/companies/roofstock?utm_source=github&utm_medium=list&utm_campaign=atlanta) | Financial Analyst | Atlanta, Georgia, United States; Charlotte, North Carolina, United States; Dallas, Texas, United States; Houston, Texas, United States; Las Vegas, Nevada, United States; Phoenix, Arizona, United States; Tampa, Florida, United States | Dec 3 | [Apply](https://job-boards.greenhouse.io/roofstock/jobs/8969973002) · [Find the hiring manager](https://warmada.com/job/roofstock-financial-analyst-c28c68dc-6145-4fe1-b394-f08e7aa435ce?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
 | [Upgrade](https://warmada.com/companies/upgrade?utm_source=github&utm_medium=list&utm_campaign=atlanta) | Director, Credit Risk, HELOC | Atlanta; United States (Remote) | Nov 30 | [Apply](https://job-boards.greenhouse.io/upgrade/jobs/4757736005) · [Find the hiring manager](https://warmada.com/job/upgrade-director-credit-risk-heloc-cc4850f1-08ab-47e0-b492-81c97fe5d602?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
-| [Mercer Advisors](https://warmada.com/companies/mercer-advisors?utm_source=github&utm_medium=list&utm_campaign=atlanta) | Tax Associate (Atlanta, GA) | Atlanta | Nov 20 | [Apply](https://job-boards.greenhouse.io/merceradvisors/jobs/5491459008) · [Find the hiring manager](https://warmada.com/job/mercer-advisors-tax-associate-atlanta-ga-e27cab95-e130-4891-9a2d-dacd9ceb3b35?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
-| [Mercer Advisors](https://warmada.com/companies/mercer-advisors?utm_source=github&utm_medium=list&utm_campaign=atlanta) | Tax Manager (Atlanta, GA) | Atlanta | Nov 20 | [Apply](https://job-boards.greenhouse.io/merceradvisors/jobs/5491499008) · [Find the hiring manager](https://warmada.com/job/mercer-advisors-tax-manager-atlanta-ga-fe97698a-e7d1-45ce-aaa4-319b95a0e067?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
 
-## HR & Recruiting (2)
+## HR & Recruiting (4)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| Secretariat | Senior Workday &amp; Compensation Analyst | Atlanta, Georgia, United States | Dec 4 | [Apply](https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4535479009) · [Find the hiring manager](https://warmada.com/job/secretariat-senior-workday-and-compensation-analyst-3ed5428c-4b96-4f08-821c-f0cd7f0cc161?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
+| [Gusto](https://warmada.com/companies/gusto?utm_source=github&utm_medium=list&utm_campaign=atlanta) | CX Business Recruiter | Atlanta, GA - Hybrid; Scottsdale, AZ - Hybrid | Dec 4 | [Apply](https://job-boards.greenhouse.io/gusto/jobs/8431097) · [Find the hiring manager](https://warmada.com/job/gusto-cx-business-recruiter-c6b396ff-e8ec-40aa-9481-342435dd4fbf?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
 | [OpenGov](https://warmada.com/companies/opengov?utm_source=github&utm_medium=list&utm_campaign=atlanta) | Sales Recruiter | US \| Georgia \| Atlanta | Dec 3 | [Apply](https://jobs.ashbyhq.com/opengov/73c8818a-4070-474e-ac64-c745f0335811) · [Find the hiring manager](https://warmada.com/job/opengov-sales-recruiter-9843cac5-34cf-4e69-a576-9228febbdcec?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
 | [ABACUS](https://warmada.com/companies/abacus?utm_source=github&utm_medium=list&utm_campaign=atlanta) | Manager, HR Business Partner | Atlanta, Georgia, United States | Nov 24 | [Apply](https://abacustechnology.com/about/careers/current-vacancies/?gh_jid=8215503003) · [Find the hiring manager](https://warmada.com/job/abacus-manager-hr-business-partner-ff95721e-b112-4fae-b773-b7b76780ee78?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
 
-## Other (22)
+## Other (24)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [EquipmentShare](https://warmada.com/companies/equipmentshare?utm_source=github&utm_medium=list&utm_campaign=atlanta) | Heavy Equipment CDL Driver | Atlanta, GA | Dec 5 | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8433994) · [Find the hiring manager](https://warmada.com/job/equipmentshare-heavy-equipment-cdl-driver-15e0b143-e676-4e06-ad7c-56ded920f128?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
+| [Gusto](https://warmada.com/companies/gusto?utm_source=github&utm_medium=list&utm_campaign=atlanta) | Content Strategy Leader | Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, Ontario - Remote | Dec 4 | [Apply](https://job-boards.greenhouse.io/gusto/jobs/8435397) · [Find the hiring manager](https://warmada.com/job/gusto-content-strategy-leader-779170d7-4e32-447e-a043-b022a5dc4f30?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
+| [Cortland](https://warmada.com/companies/cortland?utm_source=github&utm_medium=list&utm_campaign=atlanta) | Community Relations Manager-Cortland at Armour Yards | Atlanta, GA | Dec 4 | [Apply](https://job-boards.greenhouse.io/cortland/jobs/4532859009) · [Find the hiring manager](https://warmada.com/job/cortland-community-relations-manager-cortland-at-armour-yards-287d9f48-ebc8-4d8a-a769-e780ad188ac2?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
+| [Cortland](https://warmada.com/companies/cortland?utm_source=github&utm_medium=list&utm_campaign=atlanta) | Valuation Associate - Atlanta, GA | Atlanta, GA | Dec 4 | [Apply](https://job-boards.greenhouse.io/cortland/jobs/4528733009) · [Find the hiring manager](https://warmada.com/job/cortland-valuation-associate-atlanta-ga-f5f05535-e02f-48e3-b79d-64906d2cc504?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
 | [Bozzuto](https://warmada.com/companies/bozzuto?utm_source=github&utm_medium=list&utm_campaign=atlanta) | General Manager | ATLANTA, GA, 30309 | Dec 3 | [Apply](https://www.bozzuto.com/careers/job-search/5500236008/?gh_jid=5500236008) · [Find the hiring manager](https://warmada.com/job/bozzuto-general-manager-577130dc-5977-438d-aeb5-87b60cb4a031?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
 | [Charlie Health](https://warmada.com/companies/charlie-health?utm_source=github&utm_medium=list&utm_campaign=atlanta) | Territory Manager, SUD (GA, Atlanta) | Atlanta, GA | Dec 3 | [Apply](https://www.charliehealth.com/careers?gh_jid=6279544004) · [Find the hiring manager](https://warmada.com/job/charlie-health-territory-manager-sud-ga-atlanta-0e74ebd6-f01a-4949-a76f-988075ad0c0f?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
 | [AeroVect](https://warmada.com/companies/aerovect?utm_source=github&utm_medium=list&utm_campaign=atlanta) | Fleet Readiness Technician (Overnight) | Atlanta - Onsite | Dec 2 | [Apply](https://jobs.ashbyhq.com/AeroVect/9dfb8042-9a95-4f46-8fb3-f27381258cc9) · [Find the hiring manager](https://warmada.com/job/aerovect-fleet-readiness-technician-overnight-577daf6f-8d6c-46c5-9643-1ddee26e2d1b?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
@@ -105,5 +102,3 @@ A bad listing? Email hello@warmada.com with the link.
 | [Cortland](https://warmada.com/companies/cortland?utm_source=github&utm_medium=list&utm_campaign=atlanta) | Front Door Waste Technician-Cortland Oleander | Atlanta, GA | Nov 24 | [Apply](https://job-boards.greenhouse.io/cortland/jobs/4519246009) · [Find the hiring manager](https://warmada.com/job/cortland-front-door-waste-technician-cortland-oleander-29c3c476-0282-446f-a102-85cba542b17d?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
 | [Home Chef](https://warmada.com/companies/home-chef?utm_source=github&utm_medium=list&utm_campaign=atlanta) | Shift Manager - Day Shift | Atlanta, GA | Nov 24 | [Apply](https://job-boards.greenhouse.io/homechef/jobs/5474911008) · [Find the hiring manager](https://warmada.com/job/home-chef-shift-manager-day-shift-a395bcbb-8188-47d6-a94f-1a26e4454ad0?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
 | [AeroVect](https://warmada.com/companies/aerovect?utm_source=github&utm_medium=list&utm_campaign=atlanta) | IT Systems Lead | Atlanta - Onsite | Nov 24 | [Apply](https://jobs.ashbyhq.com/AeroVect/6c6e96dc-0786-4256-a418-e18eda090e28) · [Find the hiring manager](https://warmada.com/job/aerovect-it-systems-lead-3002f7e1-df58-45b4-8eb2-8608830f46fe?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
-| Backpack Healthcare | Residency Program Clinical Supervisor (LCSW) | Atlanta, GA; Baltimore, MD; Champaign, IL; Elkridge, MD; Ellicott City, MD; Richmond, VA | Nov 20 | [Apply](https://job-boards.greenhouse.io/hellobackpack/jobs/4757449005) · [Find the hiring manager](https://warmada.com/job/backpack-healthcare-residency-program-clinical-supervisor-lcsw-cc5702da-034c-43bf-966f-05cbf31d3728?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
-| Secretariat | Senior Workday HRIS Analyst | Atlanta, Georgia, United States | Nov 20 | [Apply](https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4516920009) · [Find the hiring manager](https://warmada.com/job/secretariat-senior-workday-hris-analyst-b3623686-a7df-4f73-8e5b-420d36c0d130?utm_source=github&utm_medium=list&utm_campaign=atlanta) |
