@@ -1,6 +1,6 @@
 # Atlanta Jobs
 
-Open roles in Atlanta: 85 roles at 50 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=atlanta).** Last updated 2026-12-19.
+Open roles in Atlanta: 85 roles at 50 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=atlanta).** Last updated 2026-12-20.
 
 All 85 are listed below. Browse the newest on [warmada.com/jobs/atlanta](https://warmada.com/jobs/atlanta?utm_source=github&utm_medium=list&utm_campaign=atlanta).
 
